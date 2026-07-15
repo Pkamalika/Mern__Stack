@@ -1,0 +1,17 @@
+{
+  "name": "mern-college-management",
+  "version": "1.0.0",
+  "description": "College Management System built with MERN stack",
+  "scripts": {
+    "install-all": "cd reactwithvite/backend && npm install && cd ../collegemanagement && npm install",
+    "dev": "concurrently \"cd reactwithvite/backend && npm run dev\" \"cd reactwithvite/collegemanagement && npm run dev\"",
+    "start": "concurrently \"cd reactwithvite/backend && npm start\" \"cd reactwithvite/collegemanagement && npm run preview\"",
+    "build": "cd reactwithvite/collegemanagement && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": ["mern", "college", "management", "react", "nodejs", "mongodb"],
+  "author": "Kamalika",
+  "license": "MIT"
+}
